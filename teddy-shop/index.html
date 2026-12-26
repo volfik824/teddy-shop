@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Уютные игрушки ручной работы</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">🧸 Уютные игрушки</a>
+      <nav class="nav">
+        <a href="#products">Товары</a>
+        <a href="#contacts">Контакты</a>
+        <a href="admin.html" class="admin-link">Админка</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Игрушки, сшитые с любовью</h1>
+      <p>Каждая — ручная работа, сделана с душой и заботой</p>
+      <a href="#products" class="btn">Смотреть товары</a>
+    </div>
+  </section>
+
+  <section id="products" class="products-section">
+    <div class="container">
+      <h2>Наши игрушки</h2>
+      <div id="products-grid" class="products-grid">
+        <p class="loading">Загружаем товары...</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacts" class="contacts-section">
+    <div class="container">
+      <h2>Как заказать</h2>
+      <p>Напишите нам в удобный мессенджер — обсудим детали, цвет, размер и сроки:</p>
+      <div class="contacts-buttons">
+        <a href="https://t.me/ВАШ_ТЕЛЕГРАМ" class="btn btn-outline" target="_blank">Telegram</a>
+        <a href="https://wa.me/ВАШ_НОМЕР" class="btn btn-outline" target="_blank">WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Уютные игрушки ручной работы</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
